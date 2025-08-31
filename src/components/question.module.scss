@@ -1,0 +1,45 @@
+.header {
+  margin-bottom: 15px;
+}
+
+.questionHeaderTitle {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.question-card {
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  padding: 20px;
+  .oneRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .publish {
+      color: green;
+    }
+
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+  .twoRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+}
